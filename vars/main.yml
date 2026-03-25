@@ -1,0 +1,10 @@
+---
+
+# vars file for nginx
+
+# Rpm
+rpm_gpg_key_url: https://nginx.org/keys/nginx_signing.key
+
+# Deb
+deb_gpg_key_url: https://nginx.org/keys/nginx_signing.key
+deb_gpg_path: /usr/share/keyrings/nginx-archive-keyring.gpg

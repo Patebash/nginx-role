@@ -1,0 +1,13 @@
+---
+
+# handlers file for nginx
+
+- name: Start nginx service
+  ansible.builtin.systemd:
+    name: nginx
+    state: restarted
+
+- name: Reload nginx
+  ansible.builtin.command: nginx -s reload
+  register: my_output
+  changed_when: my_output.rc != 0

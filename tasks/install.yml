@@ -1,0 +1,11 @@
+---
+
+- name: Install | DEB
+  when: ansible_facts["pkg_mgr"] == "apt"
+  ansible.builtin.include_tasks:
+    file: deb.yml
+
+- name: Install | RPM
+  when: ansible_facts["pkg_mgr"] == "yum" or ansible_facts["pkg_mgr"] == "dnf"
+  ansible.builtin.include_tasks:
+    file: rpm.yml

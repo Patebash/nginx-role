@@ -1,0 +1,6 @@
+---
+
+# defaults file for nginx
+
+nginx_user: root
+nginx_version: 1.26.3
